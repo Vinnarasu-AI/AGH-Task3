@@ -1,0 +1,92 @@
+[
+  {
+    "id": "sample_01",
+    "wav": "tests\\indian_english\\sample_01.wav",
+    "truth_file": "tests\\indian_english\\sample_01.txt",
+    "source": "nptel-indian-en",
+    "speaker": "Prof. Sanjeeva Srivastava",
+    "duration_sec": 7.0,
+    "truth": "acetic acid that fixes the protein bands in the gel and minimizes any diffusion"
+  },
+  {
+    "id": "sample_02",
+    "wav": "tests\\indian_english\\sample_02.wav",
+    "truth_file": "tests\\indian_english\\sample_02.txt",
+    "source": "nptel-indian-en",
+    "speaker": "Prof. Yatindra N Singh",
+    "duration_sec": 11.09,
+    "truth": "setup this basically it means ringing and setting of session parameters that is what"
+  },
+  {
+    "id": "sample_03",
+    "wav": "tests\\indian_english\\sample_03.wav",
+    "truth_file": "tests\\indian_english\\sample_03.txt",
+    "source": "nptel-indian-en",
+    "speaker": "Prof. S. Ghosh",
+    "duration_sec": 9.89,
+    "truth": "and then it is passed to the network layer when it is coming down and when something is being sent where the ip header gets added at the network layer"
+  },
+  {
+    "id": "sample_04",
+    "wav": "tests\\indian_english\\sample_04.wav",
+    "truth_file": "tests\\indian_english\\sample_04.txt",
+    "source": "nptel-indian-en",
+    "speaker": "Dr. Liza Das & Dr. Krishna Barua",
+    "duration_sec": 5.09,
+    "truth": "countries this is important are from countries and regions where english is not the native"
+  },
+  {
+    "id": "sample_05",
+    "wav": "tests\\indian_english\\sample_05.wav",
+    "truth_file": "tests\\indian_english\\sample_05.txt",
+    "source": "nptel-indian-en",
+    "speaker": "Prof. T.S.Natarajan",
+    "duration_sec": 9.13,
+    "truth": "that means logarithm of the output voltage will be equal to the input it is the reverse operation"
+  },
+  {
+    "id": "sample_06",
+    "wav": "tests\\indian_english\\sample_06.wav",
+    "truth_file": "tests\\indian_english\\sample_06.txt",
+    "source": "nptel-indian-en",
+    "speaker": "Prof. Vinayshil Gautam",
+    "duration_sec": 7.0,
+    "truth": "and forty days but this is still within the domain of conflation and there is a time frame"
+  },
+  {
+    "id": "sample_07",
+    "wav": "tests\\indian_english\\sample_07.wav",
+    "truth_file": "tests\\indian_english\\sample_07.txt",
+    "source": "nptel-indian-en",
+    "speaker": "Prof. B. Adhikari",
+    "duration_sec": 16.19,
+    "truth": "polymer chain from here to here is known as the kinetic chain length prior to termination"
+  },
+  {
+    "id": "sample_08",
+    "wav": "tests\\indian_english\\sample_08.wav",
+    "truth_file": "tests\\indian_english\\sample_08.txt",
+    "source": "nptel-indian-en",
+    "speaker": "Prof. P.D. Srivastava",
+    "duration_sec": 5.54,
+    "truth": "the sequence of the rational number is convergent if for a given epsilon a rational number greater"
+  },
+  {
+    "id": "sample_09",
+    "wav": "tests\\indian_english\\sample_09.wav",
+    "truth_file": "tests\\indian_english\\sample_09.txt",
+    "source": "krishan-indian-en",
+    "speaker": "speaker_1",
+    "duration_sec": 5.91,
+    "truth": "There was once a merchant who employed many carpenters and masons to build a temple in his garden."
+  },
+  {
+    "id": "sample_10",
+    "wav": "tests\\indian_english\\sample_10.wav",
+    "truth_file": "tests\\indian_english\\sample_10.txt",
+    "source": "krishan-indian-en",
+    "speaker": "speaker_1",
+    "duration_sec": 7.09,
+    "truth": "One day, a group of monkeys arrived at the site of the building and watched the workers leaving for their mid-day meals."
+  }
+]

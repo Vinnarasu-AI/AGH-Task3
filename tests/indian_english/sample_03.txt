@@ -1,0 +1,1 @@
+and then it is passed to the network layer when it is coming down and when something is being sent where the ip header gets added at the network layer

@@ -1,0 +1,1 @@
+the sequence of the rational number is convergent if for a given epsilon a rational number greater

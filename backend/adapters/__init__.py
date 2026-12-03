@@ -1,0 +1,1 @@
+"""Modular STT adapters package."""
